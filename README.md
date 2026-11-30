@@ -10,7 +10,7 @@ This repository holds the finished release distros only. Grab them from [Release
 
 ## World-First Native Ports
 
-The Nimbus Recompilation Project (TNRP) brings **16 games from 4 consoles** into a single native launcher. **13 of those games had never been natively ported to modern hardware before TNRP.** Of the other two, one is the first port of its original console release, and the other is a game other projects have also worked on. TNRP lifted it from the disc on its own.
+The Nimbus Recompilation Project (TNRP) brings **16 games from 4 consoles** into a single native launcher. **14 of those games had never been natively ported to modern hardware before TNRP.** Of the other two, one is the first port of its original console release, and the other is a game other projects have also worked on. TNRP lifted it from the disc on its own.
 
 Every game runs natively on **Linux (x86-64)**, **Windows (x64)** and **Android (arm64)**, with crossplay between all three and no emulator underneath.
 
@@ -18,7 +18,7 @@ Every game runs natively on **Linux (x86-64)**, **Windows (x64)** and **Android 
 
 | | Count | Games |
 |---|---|---|
-| World-first native ports | 13 | Budokai 2, Sagas, Supersonic Warriors, Taiketsu, Tenkaichi Tag Team, Shin Budokai, Shin Budokai – Another Road, Infinite World, Super Dragon Ball Z, Ridge Racer 2, Naruto Shippuden: Ultimate Ninja 5, Gundam vs. Gundam NEXT PLUS, Bleach: Heat the Soul 7 |
+| World-first native ports | 14 | Budokai 2, Sagas, Supersonic Warriors, Taiketsu, Tenkaichi Tag Team, Shin Budokai, Shin Budokai – Another Road, Infinite World, Super Dragon Ball Z, Ridge Racer 2, Naruto Shippuden: Ultimate Ninja 5, Gundam vs. Gundam NEXT PLUS, Bleach: Heat the Soul 7, Yu Yu Hakusho Forever |
 | First port of the original GameCube release | 1 | Dragon Ball Z: Budokai (GameCube) |
 | Other projects exist, but TNRP lifted its own port from the disc, with 3-platform crossplay | 1 | Dragon Ball Z: Budokai Tenkaichi 3 |
 
@@ -32,7 +32,8 @@ Every game runs natively on **Linux (x86-64)**, **Windows (x64)** and **Android 
 - **Dragon Ball Z: Shin Budokai** (NA): Dimps's PSP fighter with online versus on every platform.
 - **Dragon Ball Z: Shin Budokai – Another Road** (NA): the Future Trunks story intact, with Ad-Hoc versus upgraded to online crossplay.
 
-#### PlayStation 2: 3 of 4 are world firsts
+#### PlayStation 2: 4 of 5 are world firsts
+- **Yu Yu Hakusho Forever** (JP, new in Alpha 2.4): the Japan-only PS2 arena fighter, with HD texture and movie packs and online 2-player crossplay.
 - **Naruto Shippuden: Ultimate Ninja 5** (EU/JP): the last PS2 Ultimate Ninja, never released in North America, with HD textures included.
 - **Dragon Ball Z: Infinite World** (NA): the final game on the Budokai engine, free of the frame-rate slowdowns it suffers under emulation.
 - **Super Dragon Ball Z** (NA): Crafts & Meister's arcade-style fighter with online crossplay.
@@ -56,7 +57,7 @@ Every game runs natively on **Linux (x86-64)**, **Windows (x64)** and **Android 
 
 ### Games that never came to North America
 
-Four of the world-first ports, **Ultimate Ninja 5**, **Gundam vs. Gundam NEXT PLUS**, **Ridge Racer 2** and **Bleach: Heat the Soul 7**, never had an official North American release. TNRP makes these imports playable natively on PC and Android handhelds, with modern controls, HD texture packs, English text where needed and online play through servers in 16 cities worldwide.
+Five of the world-first ports, **Ultimate Ninja 5**, **Gundam vs. Gundam NEXT PLUS**, **Ridge Racer 2**, **Bleach: Heat the Soul 7** and **Yu Yu Hakusho Forever**, never had an official North American release. TNRP makes these imports playable natively on PC and Android handhelds, with modern controls, HD texture packs, English text where needed and online play through servers in 16 cities worldwide.
 
 > **Legal notice:** TNRP ships only the native runtime. It includes no copyrighted game assets, ROMs or BIOS files. You need to supply your own legally dumped discs or ROMs.
 
