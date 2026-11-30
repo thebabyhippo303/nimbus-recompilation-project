@@ -10,6 +10,17 @@ This repository holds the finished release distros only. Grab them from [Release
 
 ## World-First Native Ports
 
+**AAL > TNRP > TRIBA.** Animorph Allocations (AAL) now has two projects with **19 native ports** between them: **16 in TNRP** and **3 in TriBA**. **16 of the 19 are world firsts**: 14 in TNRP and 2 in TriBA.
+
+### By project
+
+| Project | Games | World firsts |
+|---|---|---|
+| TNRP (this repository) | 16 games from 4 consoles: GameCube, Game Boy Advance, PSP and PlayStation 2 | 14 |
+| [TriBA](https://github.com/AAL-TNRP-TRIBA/TriBA) | 3 Game Boy Advance adventures in their own small app | 2 |
+
+### TNRP: 14 of 16 are world firsts
+
 The Nimbus Recompilation Project (TNRP) brings **16 games from 4 consoles** into a single native launcher. **14 of those games had never been natively ported to modern hardware before TNRP.** Of the other two, one is the first port of its original console release, and the other is a game other projects have also worked on. TNRP lifted it from the disc on its own.
 
 Every game runs natively on **Linux (x86-64)**, **Windows (x64)** and **Android (arm64)**, with crossplay between all three and no emulator underneath.
@@ -54,6 +65,16 @@ Every game runs natively on **Linux (x86-64)**, **Windows (x64)** and **Android 
 #### Game Boy Advance: 2 of 2 are world firsts
 - **Dragon Ball Z: Supersonic Warriors** (NA): local 2-player and online crossplay inside the launcher.
 - **Dragon Ball Z: Taiketsu** (NA): multiplayer across every platform.
+
+### TriBA: 2 of 3 are world firsts
+
+TriBA is a separate small app with its own home at [github.com/AAL-TNRP-TRIBA/TriBA](https://github.com/AAL-TNRP-TRIBA/TriBA). It runs natively on Linux, Windows and Android like TNRP, with no emulator underneath. Other community projects exist for all three games. TriBA uses none of them: its ports were lifted from the original cartridges by TNRP itself.
+
+- **The Legend of Zelda: Four Swords** (GBA, NA): **world first playable release.** The first native version of the GBA game that anyone can download and run, the first on Linux and Android, and the first with native online crossplay in place of link cable emulation, for 2 to 4 players. Other active projects: [FourSwordsRecomp](https://github.com/Jyhsus/FourSwordsRecomp) runs local multiplayer on Windows for people who build it themselves and has no release or online play yet; [lttp-recompiled](https://github.com/sp00nznet/lttp-recompiled) does not reach the title screen yet; [zeldaalttp](https://github.com/camthesaxman/zeldaalttp) is a partial disassembly.
+- **The Legend of Zelda: A Link to the Past** (GBA, NA): **world first playable native port of the GBA version**, with its voice clips, the Palace of the Four Sword and the Riddle Quest. Other active projects: the SNES game has the PC port [zelda3](https://github.com/snesrev/zelda3) and SNES recompilations such as [ZeldaAlttPSNESRecomp](https://github.com/mstan/ZeldaAlttPSNESRecomp); for the GBA version, lttp-recompiled and the zeldaalttp disassembly above are not playable.
+- **The Legend of Zelda: The Minish Cap** (GBA, NA): **not a world first.** Other active projects: the [zeldaret/tmc](https://github.com/zeldaret/tmc) decompilation, [Project Picori](https://github.com/999sian/tmc) (a native PC port made from it, with community Android versions) and [MinishCapRecomp](https://github.com/mstan/MinishCapRecomp) (a static recompilation for PC). Having all three games together in one app is a first.
+
+Four Swords and A Link to the Past are the first released static recompilations of the GBA cartridge.
 
 ### Games that never came to North America
 
