@@ -2,19 +2,15 @@
 
 **TNRP** (The Nimbus Recompilation Project, formerly The Nimbus Project) is a free fan project by Animorph Allocations.
 
-Native ports of Dragon Ball Z: Budokai, Budokai 2 and Sagas (NTSC-U GameCube), Supersonic Warriors and Taiketsu (USA Game Boy Advance), Tenkaichi Tag Team, Shin Budokai and Shin Budokai – Another Road (USA PSP), Infinite World (USA PlayStation 2, SLUS-21842), Super Dragon Ball Z (USA PlayStation 2, SLUS-21442), Budokai Tenkaichi 3 (USA PlayStation 2, SLUS-21678), Ridge Racer 2 (Europe PlayStation Portable, UCES-00422), Naruto Shippuden: Ultimate Ninja 5 (Europe PlayStation 2, SLES-55605), Mobile Suit Gundam: Gundam vs. Gundam NEXT PLUS (Japan PlayStation Portable, NPJH-50107), and Bleach: Heat the Soul 7 (Asia PlayStation Portable, NPHG00087). Fifteen native ports on Linux, Windows and Android (four consoles: GameCube, GBA, PSP and PS2), with online play and crossplay across all three platforms on regional servers. Dragon Ball remains the heart of TNRP. Ridge Racer 2 went online in 2.1, with 2 to 8 player crossplay racing through Wireless Battle.
+Native ports of Dragon Ball Z: Budokai, Budokai 2 and Sagas (NTSC-U GameCube), Supersonic Warriors and Taiketsu (USA Game Boy Advance), Tenkaichi Tag Team, Shin Budokai and Shin Budokai – Another Road (USA PSP), Infinite World (USA PlayStation 2, SLUS-21842), Super Dragon Ball Z (USA PlayStation 2, SLUS-21442), Budokai Tenkaichi 3 (USA PlayStation 2, SLUS-21678), Ridge Racer 2 (Europe PlayStation Portable, UCES-00422), Naruto Shippuden: Ultimate Ninja 5 (Europe PlayStation 2, SLES-55605), Mobile Suit Gundam: Gundam vs. Gundam NEXT PLUS (Japan PlayStation Portable, NPJH-50107), Bleach: Heat the Soul 7 (Asia PlayStation Portable, NPHG00087), and Yu Yu Hakusho Forever (Japan PlayStation 2, SLPS-25499). Sixteen native ports on Linux, Windows and Android (four consoles: GameCube, GBA, PSP and PS2), with online play and crossplay across all three platforms on regional servers. Dragon Ball remains the heart of TNRP. Ridge Racer 2 went online in 2.1, with 2 to 8 player crossplay racing through Wireless Battle.
 
 **Official website:** [nimbusrecomp.org](https://nimbusrecomp.org/)
 
 This repository holds the finished release distros only. Grab them from [Releases](https://github.com/thebabyhippo303/nimbus-recompilation-project/releases).
 
-## Coming soon
-
-**Yu Yu Hakusho Forever** (Japan, PlayStation 2, SLPS-25499) is game 16. It is not in a released build yet. Dragon Ball remains the heart of TNRP.
-
 ## World-First Native Ports
 
-The Nimbus Recompilation Project (TNRP) brings **15 games from 4 consoles** into a single native launcher. **13 of those 15 games had never been natively ported to modern hardware before TNRP.** Of the other two, one is the first port of its original console release, and the other is a game other projects have also worked on. TNRP lifted it from the disc on its own.
+The Nimbus Recompilation Project (TNRP) brings **16 games from 4 consoles** into a single native launcher. **13 of those games had never been natively ported to modern hardware before TNRP.** Of the other two, one is the first port of its original console release, and the other is a game other projects have also worked on. TNRP lifted it from the disc on its own.
 
 Every game runs natively on **Linux (x86-64)**, **Windows (x64)** and **Android (arm64)**, with crossplay between all three and no emulator underneath.
 
@@ -44,7 +40,7 @@ Every game runs natively on **Linux (x86-64)**, **Windows (x64)** and **Android 
   - One build of the game runs natively on Linux, Windows and Android, with crossplay between all three.
   - Built-in online play with friends, parties and voice chat, with no Parsec, plug-ins or emulator netplay setup.
   - Shaders are precompiled ahead of time, so there's no stutter while they compile mid-match.
-  - It lives in the same launcher as the other 14 games, sharing one friends list and party system.
+  - It lives in the same launcher as the other 15 games, sharing one friends list and party system.
 
 #### GameCube: 2 world firsts plus 1 GameCube first
 - **Dragon Ball Z: Budokai 2** (NA): the first native port on any platform, with online versus and HD texture packs.
@@ -92,17 +88,17 @@ If a project is built cleanly on original code and permissive dependencies, keep
 
 At the end of the day, players who just want to boot up Budokai Tenkaichi 3 or Ultimate Ninja 5 with crossplay care about whether the build runs fast and works, not whether critics on Reddit get to read the C++ files.
 
-## Current version: Alpha 2.3 (22 Nov 2026)
+## Current version: Alpha 2.4 (29 Nov 2026)
 
 | Platform | File | SHA256 |
 |---|---|---|
-| Linux x86_64 (Ubuntu 26.04, Vulkan GPU) | [`Nimbus-Alpha-2.3-Linux-x86_64.run`](https://github.com/thebabyhippo303/nimbus-recompilation-project/releases/download/alpha-2.3/Nimbus-Alpha-2.3-Linux-x86_64.run) | `ad962ce3b46a852036987a724a5f8eb1a41dfb56ebed37a44c397c093869d352` |
-| Windows x64 (Windows 11, Vulkan GPU) | [`Nimbus-Alpha-2.3-Windows-x64.zip`](https://github.com/thebabyhippo303/nimbus-recompilation-project/releases/download/alpha-2.3/Nimbus-Alpha-2.3-Windows-x64.zip) | `370ba19211863eb8ccc3d25c0cc95e9aaf2c4f52450aca02887664564a15a13f` |
-| Android arm64 (Android 13+, Vulkan GPU) | [`Nimbus-Alpha-2.3-Android-arm64.apk`](https://github.com/thebabyhippo303/nimbus-recompilation-project/releases/download/alpha-2.3/Nimbus-Alpha-2.3-Android-arm64.apk) | `d2122ff208fc5839687199ccf1fcb4078dbfd10891f67c3019fe24539ed75a6d` |
+| Linux x86_64 (Ubuntu 26.04, Vulkan GPU) | [`Nimbus-Alpha-2.4-Linux-x86_64.run`](https://github.com/thebabyhippo303/nimbus-recompilation-project/releases/download/alpha-2.4/Nimbus-Alpha-2.4-Linux-x86_64.run) | `df884612eee0d02710970eac3286200e53e76bb5e866249f96cad874ecfbbb4f` |
+| Windows x64 (Windows 11, Vulkan GPU) | [`Nimbus-Alpha-2.4-Windows-x64.zip`](https://github.com/thebabyhippo303/nimbus-recompilation-project/releases/download/alpha-2.4/Nimbus-Alpha-2.4-Windows-x64.zip) | `3910e9de5aaa556669cb26aa30432568e14d012185698c9729b3f7eda36d2f64` |
+| Android arm64 (Android 13+, Vulkan GPU) | [`Nimbus-Alpha-2.4-Android-arm64.apk`](https://github.com/thebabyhippo303/nimbus-recompilation-project/releases/download/alpha-2.4/Nimbus-Alpha-2.4-Android-arm64.apk) | `cdd35799fb7d9363e6dc3cea2ec1a231c5270b22174aecb195028576e4d311b5` |
 
-Also mirrored on the CDN: [R2 builds/alpha-2.3](https://pub-c43e1e02f5fe49a39b0aae898e74e6ce.r2.dev/builds/alpha-2.3/). Older Alpha 2.2.x builds remain at [R2 builds/alpha-2.2.1](https://pub-c43e1e02f5fe49a39b0aae898e74e6ce.r2.dev/builds/alpha-2.2.1/) (Linux and Windows), [Android 2.2.2](https://pub-c43e1e02f5fe49a39b0aae898e74e6ce.r2.dev/builds/alpha-2.2.2/android/Nimbus-Alpha-2.2.2-Android-arm64.apk), and [R2 builds/alpha-2.2](https://pub-c43e1e02f5fe49a39b0aae898e74e6ce.r2.dev/builds/alpha-2.2/).
+Also mirrored on the CDN: [R2 builds/alpha-2.4](https://pub-c43e1e02f5fe49a39b0aae898e74e6ce.r2.dev/builds/alpha-2.4/). Older Alpha 2.3 builds remain at [R2 builds/alpha-2.3](https://pub-c43e1e02f5fe49a39b0aae898e74e6ce.r2.dev/builds/alpha-2.3/), and older Alpha 2.2.x builds remain at [R2 builds/alpha-2.2.1](https://pub-c43e1e02f5fe49a39b0aae898e74e6ce.r2.dev/builds/alpha-2.2.1/) (Linux and Windows), [Android 2.2.2](https://pub-c43e1e02f5fe49a39b0aae898e74e6ce.r2.dev/builds/alpha-2.2.2/android/Nimbus-Alpha-2.2.2-Android-arm64.apk), and [R2 builds/alpha-2.2](https://pub-c43e1e02f5fe49a39b0aae898e74e6ce.r2.dev/builds/alpha-2.2/).
 
-Check your download against `SHA256SUMS` (`sha256sum -c SHA256SUMS`). Release notes: [Alpha 2.3](https://github.com/thebabyhippo303/nimbus-recompilation-project/releases/tag/alpha-2.3) (current), with earlier notes at [Alpha 2.2.2](https://github.com/thebabyhippo303/nimbus-recompilation-project/releases/tag/alpha-2.2.2), [Alpha 2.2.1](https://github.com/thebabyhippo303/nimbus-recompilation-project/releases/tag/alpha-2.2.1), and [Alpha 2.2](https://github.com/thebabyhippo303/nimbus-recompilation-project/releases/tag/alpha-2.2). Trailer: [Alpha 2.3 trailer](https://pub-c43e1e02f5fe49a39b0aae898e74e6ce.r2.dev/video/alpha-2.3/TNRP-Alpha-2.3-Trailer.mp4). HD texture packs, including the new packs for Bleach: Heat the Soul 7, are on the [website](https://nimbusrecomp.org/#alpha-2-3).
+Check your download against `SHA256SUMS` (`sha256sum -c SHA256SUMS`). Release notes: [Alpha 2.4](https://github.com/thebabyhippo303/nimbus-recompilation-project/releases/tag/alpha-2.4) (current), with earlier notes at [Alpha 2.3](https://github.com/thebabyhippo303/nimbus-recompilation-project/releases/tag/alpha-2.3), [Alpha 2.2.2](https://github.com/thebabyhippo303/nimbus-recompilation-project/releases/tag/alpha-2.2.2), [Alpha 2.2.1](https://github.com/thebabyhippo303/nimbus-recompilation-project/releases/tag/alpha-2.2.1), and [Alpha 2.2](https://github.com/thebabyhippo303/nimbus-recompilation-project/releases/tag/alpha-2.2). Trailer: [Alpha 2.3 trailer](https://pub-c43e1e02f5fe49a39b0aae898e74e6ce.r2.dev/video/alpha-2.3/TNRP-Alpha-2.3-Trailer.mp4). HD texture packs, including the new packs for Yu Yu Hakusho Forever, are on the [website](https://nimbusrecomp.org/#alpha-2-4).
 
 # Nimbus Alpha 2.3
 
@@ -166,7 +162,7 @@ Thanks to Velkooky on Reddit for finding and reporting this bug.
 
 Previous releases: [Alpha 2.1](https://github.com/thebabyhippo303/nimbus-recompilation-project/releases/tag/alpha-2.1) (Nov 14, 2026) · [Alpha 2.0](https://github.com/thebabyhippo303/nimbus-recompilation-project/releases/tag/alpha-2.0) (Nov 11, 2026) · [Alpha 1.9](https://github.com/thebabyhippo303/nimbus-recompilation-project/releases/tag/alpha-1.9) (Nov 9, 2026) · [Alpha 1.8](https://github.com/thebabyhippo303/nimbus-recompilation-project/releases/tag/alpha-1.8) (Nov 8, 2026) · [Alpha 1.7](https://github.com/thebabyhippo303/nimbus-recompilation-project/releases/tag/alpha-1.7) (Nov 7, 2026) · [Alpha 1.6](https://github.com/thebabyhippo303/nimbus-recompilation-project/releases/tag/alpha-1.6) (Nov 6, 2026) · [Alpha 1.5](https://github.com/thebabyhippo303/nimbus-recompilation-project/releases/tag/alpha-1.5) (Nov 5, 2026) · [Alpha 1.4](https://github.com/thebabyhippo303/nimbus-recompilation-project/releases/tag/alpha-1.4) (Nov 3, 2026) · [Alpha 1.3](https://github.com/thebabyhippo303/nimbus-recompilation-project/releases/tag/alpha-1.3) (Nov 2, 2026) · [Alpha 1.2](https://github.com/thebabyhippo303/nimbus-recompilation-project/releases/tag/alpha-1.2) (Nov 2, 2026) · [Alpha 1.1](https://github.com/thebabyhippo303/nimbus-recompilation-project/releases/tag/alpha-1.1) (Nov 2, 2026) · [Alpha 1.0](https://github.com/thebabyhippo303/nimbus-recompilation-project/releases/tag/alpha-1.0) (Nov 1, 2026).
 
-You need your own NTSC-U discs, your own Supersonic Warriors (USA) and Taiketsu (USA) ROMs, your own Tenkaichi Tag Team (USA, ULUS10537), Shin Budokai (USA, ULUS10081) and Shin Budokai – Another Road (USA, ULUS10234) ISO, CSO or ZSO, your own Infinite World (USA, SLUS-21842) disc image, your own Super Dragon Ball Z (USA, SLUS-21442) disc image, your own Budokai Tenkaichi 3 (USA, SLUS-21678) disc image, your own Ridge Racer 2 (Europe, UCES-00422) ISO, CSO or ZSO, your own Ultimate Ninja 5 (Europe, SLES-55605) disc image, and your own Gundam vs. Gundam NEXT PLUS (Japan, NPJH-50107) ISO, CSO or ZSO, and your own Bleach: Heat the Soul 7 (Asia, NPHG00087) ISO, CSO or ZSO. The runtime components for all fifteen games are bundled; no original disc images, ROMs or ISOs are included.
+You need your own NTSC-U discs, your own Supersonic Warriors (USA) and Taiketsu (USA) ROMs, your own Tenkaichi Tag Team (USA, ULUS10537), Shin Budokai (USA, ULUS10081) and Shin Budokai – Another Road (USA, ULUS10234) ISO, CSO or ZSO, your own Infinite World (USA, SLUS-21842) disc image, your own Super Dragon Ball Z (USA, SLUS-21442) disc image, your own Budokai Tenkaichi 3 (USA, SLUS-21678) disc image, your own Ridge Racer 2 (Europe, UCES-00422) ISO, CSO or ZSO, your own Ultimate Ninja 5 (Europe, SLES-55605) disc image, and your own Gundam vs. Gundam NEXT PLUS (Japan, NPJH-50107) ISO, CSO or ZSO, and your own Bleach: Heat the Soul 7 (Asia, NPHG00087) ISO, CSO or ZSO, and your own Yu Yu Hakusho Forever (Japan, SLPS-25499) disc image. The runtime components for all sixteen games are bundled; no original disc images, ROMs or ISOs are included.
 
 ## What's new in Alpha 2.2
 
@@ -212,7 +208,7 @@ Read top to bottom. GameCube, Game Boy Advance, PSP, and PlayStation 2 each have
 04  BUILD & VERIFY  Check required features through the real launcher
                     before final profiling and optimization
                          ↓
-05  NATIVE CORES    15 game cores across four console families
+05  NATIVE CORES    16 game cores across four console families
                          ↓
 06  NIMBUS HOST     Four console hosts → one shared Vulkan renderer
                     Launcher, input, audio, saves, and netplay
