@@ -8,8 +8,10 @@ Native ports of Dragon Ball Z: Budokai, Budokai 2 and Sagas (NTSC-U GameCube), S
 
 This repository holds the finished release distros only. Grab them from [Releases](https://github.com/thebabyhippo303/nimbus-recompilation-project/releases).
 
-New standalone project: TriBA
-3 native GBA ports with crossplay and local 2-4 player split screen with rollback net code. A link to the past, four swords, and the minish cap.
+New standalone project with it's own account and repo: TriBA
+3 native GBA ports with crossplay and local 2-4 player split screen with rollback net code. 
+
+The Legend of Zelda: A link to the past, four swords, and the minish cap.
 
 ## World-First Native Ports
 
