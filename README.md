@@ -8,7 +8,7 @@ Native ports of Dragon Ball Z: Budokai, Budokai 2 and Sagas (NTSC-U GameCube), S
 
 This repository holds the finished release distros only. Grab them from [Releases](https://github.com/thebabyhippo303/nimbus-recompilation-project/releases).
 
-New standalone project released November 29th moving us to 19 completed and playable ports in the month of November alone.
+New standalone project released November 30th moving us to 19 completed and playable ports in the month of November alone.
 
 With it's own account and repo: TriBA
 3 native GBA ports with crossplay and local 2-4 player split screen with rollback net code. 
