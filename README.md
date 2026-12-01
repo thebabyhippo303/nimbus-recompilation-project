@@ -8,6 +8,8 @@ Native ports of Dragon Ball Z: Budokai, Budokai 2 and Sagas (NTSC-U GameCube), S
 
 This repository holds the finished release distros only. Grab them from [Releases](https://github.com/thebabyhippo303/nimbus-recompilation-project/releases).
 
+New standalone project: TriBA
+
 ## World-First Native Ports
 
 **AAL > TNRP > TRIBA.** Animorph Allocations (AAL) now has two projects with **19 native ports** between them: **16 in TNRP** and **3 in TriBA**. **16 of the 19 are world firsts**: 14 in TNRP and 2 in TriBA.
