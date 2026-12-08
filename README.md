@@ -98,7 +98,7 @@ Having all three Sonic Advance cartridges together in one native app with rollba
 
 KirBA is a separate small app with its own home at [github.com/AAL-TNRP-TRIBA/KirBA](https://github.com/AAL-TNRP-TRIBA/KirBA) ([Alpha 1.0 release](https://github.com/AAL-TNRP-TRIBA/KirBA/releases/tag/alpha-1.0)). It runs natively on Linux, Windows and Android like TNRP, with no emulator underneath. KirBA uses no external decompilation code: both ports were lifted from the original cartridges by TNRP itself.
 
-- **Kirby: Nightmare in Dream Land** (GBA, NA): **world first playable native release.** The first finished native version across Linux, Windows and Android, with 2 to 4 player rollback online co op crossplay and Quick Match in place of link cable emulation. Other active projects include an in progress decompilation ([knidl](https://github.com/overjt/knidl)) and browser wrappers.
+- **Kirby: Nightmare in Dream Land** (GBA, NA): **world first playable native release.** The first finished native version across Linux, Windows and Android, with 2 to 4 player rollback online co op crossplay and Quick Match in place of link cable emulation. Other active projects include a GBA ROM decompilation ([knidl](https://github.com/overjt/knidl), which builds a GBA ROM rather than a native PC or Android port) and browser wrappers.
 - **Kirby & The Amazing Mirror** (GBA, NA): **not a first native PC port.** The [jiangzhengwenjz/katam](https://github.com/jiangzhengwenjz/katam) decompilation has community PC and web builds. KirBA brings the first finished cross platform release across Linux, Windows and Android with 2 to 4 player rollback online co op crossplay and Quick Match, together in one app alongside Nightmare in Dream Land.
 
 ### Games that never came to North America
