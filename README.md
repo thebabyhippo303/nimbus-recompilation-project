@@ -8,23 +8,24 @@ Native ports of Dragon Ball Z: Budokai, Budokai 2 and Sagas (NTSC-U GameCube), S
 
 This repository holds the finished release distros only. Grab them from [Releases](https://github.com/thebabyhippo303/nimbus-recompilation-project/releases).
 
-New standalone project released November 30th moving us to 19 completed and playable ports in the month of November alone.
+Three standalone Game Boy Advance apps now sit alongside TNRP under the AAL banner, bringing the total to **24 completed and playable native ports** across Linux, Windows and Android:
 
-With it's own account and repo: TriBA
-3 native GBA ports with crossplay and local 2-4 player split screen with rollback net code. 
-
-The Legend of Zelda: A link to the past, four swords, and the minish cap.
+- **[TriBA](https://github.com/AAL-TNRP-TRIBA/TriBA)** (released November 30): The Legend of Zelda: A Link to the Past (GBA), Four Swords and The Minish Cap, with 2 to 4 player rollback online crossplay and local split screen.
+- **[SABA](https://github.com/AAL-TNRP-TRIBA/SABA)** (released December 7): Sonic Advance, Sonic Advance 2 and Sonic Advance 3, with 2 to 4 player rollback online crossplay, Quick Match and compressed HD asset packs.
+- **[KirBA](https://github.com/AAL-TNRP-TRIBA/KirBA)** (released December 7): Kirby & The Amazing Mirror and Kirby: Nightmare in Dream Land, with 2 to 4 player rollback online co op crossplay and Quick Match.
 
 ## World-First Native Ports
 
-**AAL > TNRP > TRIBA.** Animorph Allocations (AAL) now has two projects with **19 native ports** between them: **16 in TNRP** and **3 in TriBA**. **16 of the 19 are world firsts**: 14 in TNRP and 2 in TriBA.
+**AAL > TNRP > STANDALONE (TriBA, SABA, KirBA).** Animorph Allocations (AAL) now has four projects with **24 native ports** between them: **16 in TNRP**, **3 in TriBA**, **3 in SABA** and **2 in KirBA**. **18 of the 24 are world firsts**: 14 in TNRP, 2 in TriBA, 1 in SABA and 1 in KirBA.
 
 ### By project
 
 | Project | Games | World firsts |
 |---|---|---|
 | TNRP (this repository) | 16 games from 4 consoles: GameCube, Game Boy Advance, PSP and PlayStation 2 | 14 |
-| [TriBA](https://github.com/AAL-TNRP-TRIBA/TriBA) | 3 Game Boy Advance adventures in their own small app | 2 |
+| [TriBA](https://github.com/AAL-TNRP-TRIBA/TriBA) | 3 Game Boy Advance Zelda adventures in their own small app | 2 |
+| [SABA](https://github.com/AAL-TNRP-TRIBA/SABA) | 3 Game Boy Advance Sonic Advance games in their own small app, with HD asset packs | 1 |
+| [KirBA](https://github.com/AAL-TNRP-TRIBA/KirBA) | 2 Game Boy Advance Kirby co op adventures in their own small app | 1 |
 
 ### TNRP: 14 of 16 are world firsts
 
@@ -82,6 +83,23 @@ TriBA is a separate small app with its own home at [github.com/AAL-TNRP-TRIBA/Tr
 - **The Legend of Zelda: The Minish Cap** (GBA, NA): **not a world first.** Other active projects: the [zeldaret/tmc](https://github.com/zeldaret/tmc) decompilation, [Project Picori](https://github.com/999sian/tmc) (a native PC port made from it, with community Android versions) and [MinishCapRecomp](https://github.com/mstan/MinishCapRecomp) (a static recompilation for PC). Having all three games together in one app is a first.
 
 Four Swords and A Link to the Past are the first released static recompilations of the GBA cartridge.
+
+### SABA: 1 of 3 is a world first
+
+SABA is a separate small app with its own home at [github.com/AAL-TNRP-TRIBA/SABA](https://github.com/AAL-TNRP-TRIBA/SABA) ([Alpha 1.0 release](https://github.com/AAL-TNRP-TRIBA/SABA/releases/tag/alpha-1.0)). It runs natively on Linux, Windows and Android like TNRP, with no emulator underneath and compressed HD asset packs on [nimbusrecomp.org](https://nimbusrecomp.org/#hd-packs). SABA uses no external decompilation code: all three ports were lifted from the original cartridges by TNRP itself.
+
+- **Sonic Advance 3** (GBA, NA): **world first playable native release.** The first finished native version of Sonic Advance 3 that anyone can download and run across Linux, Windows and Android, with 2 to 4 player rollback online crossplay, Quick Match and HD asset packs. Other active project: [SAT-R/sa3](https://github.com/SAT-R/sa3) is an in progress C decompilation without a finished playable release or online crossplay.
+- **Sonic Advance** (GBA, NA): **not a first native port.** Other active projects include [SAT-R](https://github.com/SAT-R/sa2) and [SonicAdvanceRecomp](https://github.com/smiluredev/SonicAdvanceRecomp). SABA brings the first finished cross platform release across Linux, Windows and Android with 2 to 4 player rollback online crossplay, Quick Match and compressed HD asset packs.
+- **Sonic Advance 2** (GBA, NA): **not a first native port.** The [SAT-R/sa2](https://github.com/SAT-R/sa2) decompilation has native PC builds. SABA brings the first finished cross platform release across Linux, Windows and Android with 2 to 4 player rollback online crossplay, Quick Match and compressed HD asset packs.
+
+Having all three Sonic Advance cartridges together in one native app with rollback online crossplay and compressed HD asset packs across Linux, Windows and Android is a first.
+
+### KirBA: 1 of 2 is a world first
+
+KirBA is a separate small app with its own home at [github.com/AAL-TNRP-TRIBA/KirBA](https://github.com/AAL-TNRP-TRIBA/KirBA) ([Alpha 1.0 release](https://github.com/AAL-TNRP-TRIBA/KirBA/releases/tag/alpha-1.0)). It runs natively on Linux, Windows and Android like TNRP, with no emulator underneath. KirBA uses no external decompilation code: both ports were lifted from the original cartridges by TNRP itself.
+
+- **Kirby: Nightmare in Dream Land** (GBA, NA): **world first playable native release.** The first finished native version across Linux, Windows and Android, with 2 to 4 player rollback online co op crossplay and Quick Match in place of link cable emulation. Other active projects include an in progress decompilation ([knidl](https://github.com/overjt/knidl)) and browser wrappers.
+- **Kirby & The Amazing Mirror** (GBA, NA): **not a first native PC port.** The [jiangzhengwenjz/katam](https://github.com/jiangzhengwenjz/katam) decompilation has community PC and web builds. KirBA brings the first finished cross platform release across Linux, Windows and Android with 2 to 4 player rollback online co op crossplay and Quick Match, together in one app alongside Nightmare in Dream Land.
 
 ### Games that never came to North America
 
