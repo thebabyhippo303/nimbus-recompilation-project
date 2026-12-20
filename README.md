@@ -2,6 +2,9 @@
 
 **TNRP** (The Nimbus Recompilation Project, formerly The Nimbus Project) is a free fan project by Animorph Allocations.
 
+
+*Steam Deck/Controller users* Select/back + Start can open the ingame settings menu. 
+
 Native ports of Dragon Ball Z: Budokai, Budokai 2 and Sagas (NTSC-U GameCube), Supersonic Warriors and Taiketsu (USA Game Boy Advance), Tenkaichi Tag Team, Shin Budokai and Shin Budokai – Another Road (USA PSP), Infinite World (USA PlayStation 2, SLUS-21842), Super Dragon Ball Z (USA PlayStation 2, SLUS-21442), Budokai Tenkaichi 3 (USA PlayStation 2, SLUS-21678), Ridge Racer 2 (Europe PlayStation Portable, UCES-00422), Naruto Shippuden: Ultimate Ninja 5 (Europe PlayStation 2, SLES-55605), Mobile Suit Gundam: Gundam vs. Gundam NEXT PLUS (Japan PlayStation Portable, NPJH-50107), Bleach: Heat the Soul 7 (Asia PlayStation Portable, NPHG00087), and Yu Yu Hakusho Forever (Japan PlayStation 2, SLPS-25499). Sixteen native ports on Linux, Windows and Android (four consoles: GameCube, GBA, PSP and PS2), with online play and crossplay across all three platforms on regional servers. Dragon Ball remains the heart of TNRP. Ridge Racer 2 went online in 2.1, with 2 to 8 player crossplay racing through Wireless Battle.
 
 **Official website:** [nimbusrecomp.org](https://nimbusrecomp.org/)
