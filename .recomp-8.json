@@ -1,0 +1,50 @@
+{
+  "$schema": "https://recomp.fyi/schema/v1.json",
+  "game": "Dragon Ball Z: Budokai 2",
+  "wikidata": "Q3108132",
+  "system": "GameCube",
+  "type": "recomp",
+  "original": {
+    "region": "USA",
+    "serial": "GZ3E70"
+  },
+  "project": "The Nimbus Recompilation Project (TNRP)",
+  "status": "released",
+  "targets": [
+    "Windows",
+    "Linux",
+    "Android",
+    "Steam Deck"
+  ],
+  "toolchain": [
+    "Nimbus Lifter",
+    "Eye of Providence"
+  ],
+  "approach": "Ahead-of-time static recompilation to native C/C++ with Eye of Providence Vulkan renderer and cross-platform online play",
+  "maintainers": [
+    {
+      "name": "thebabyhippo303",
+      "link": "https://github.com/thebabyhippo303"
+    },
+    {
+      "name": "Animorph Allocations",
+      "link": "https://nimbusrecomp.org/"
+    }
+  ],
+  "links": [
+    {
+      "label": "Website",
+      "url": "https://nimbusrecomp.org/"
+    },
+    {
+      "label": "Releases",
+      "url": "https://github.com/thebabyhippo303/nimbus-recompilation-project/releases"
+    }
+  ],
+  "tags": [
+    "vulkan",
+    "crossplay",
+    "multi-game-launcher"
+  ],
+  "notes": "Included in the 16-game TNRP native launcher across Linux, Windows, and Android with online crossplay versus and optional HD texture packs. Bring your own original copy."
+}
