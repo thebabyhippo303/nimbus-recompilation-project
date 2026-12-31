@@ -12,6 +12,8 @@
 
 <br>
 
+*NOTE* Rumble and APIS will come to the main TNRP launcher soon! For now it is available in the TNRP GC Vault and it's individual releases (Recomp Die Press) 
+
 **The Nimbus Recompilation Project (TNRP)** is a free fan project by **Animorph Allocations (AAL)** bringing **16 statically recompiled console games across GameCube, GBA, PSP, and PlayStation 2** into one unified native launcher — with **zero emulation**, **precompiled Vulkan shaders**, **optional HD texture & movie packs**, and **built-in online crossplay across Windows, Linux, and Android**.
 
 [**Download Latest Release**](#download-latest-builds-alpha-24--windows-241) · [**Quick Install & Setup**](#quick-install--setup-guide) · [**16 Supported Games**](#supported-games-16-titles--4-consoles) · [**Open-Source Stack & Textbooks**](#open-source-infrastructure--free-textbooks) · [**Watch Trailer**](https://pub-c43e1e02f5fe49a39b0aae898e74e6ce.r2.dev/video/alpha-2.3/TNRP-Alpha-2.3-Trailer.mp4)
